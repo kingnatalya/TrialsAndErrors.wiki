@@ -13,4 +13,8 @@ https://www.youtube.com/watch?v=Ek4o40w1tH4&list=PL8KiuH6vpACV-F7jXribe4YveGBhBe
 Images of my code:
 (https://imgur.com/a/B1Mgq5I)
 
+In Contentful, I created a space called "Cool Thangs". I wanted to show a simple page with an example blog post entitled, "Me in France" - if you would like to take a look.
+
 So because I ran out of time, this is where I became stuck, but I am happy I tried. 
+
+Thanks!
